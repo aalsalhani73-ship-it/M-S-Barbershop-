@@ -1,0 +1,1 @@
+Denne fil er en lokal booking-side for M&S Barbershop. Den giver dig mulighed for at booke en aftale nemt, hvor du kan vælge dato og tidspunkt. Sørg for at indtaste dine oplysninger korrekt, så din booking kan bekræfte
